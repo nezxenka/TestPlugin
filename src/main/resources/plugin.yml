@@ -1,0 +1,5 @@
+name: TestPlugin
+version: '${version}'
+main: ru.nezxenka.testplugin.TestPlugin
+author: ["nezxenka"]
+api-version: '1.16'
